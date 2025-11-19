@@ -261,7 +261,7 @@ This template can become:
 
 ## Learn More 📚
 
-- [Mastra Documentation](https://docs.mastra.ai)
+- [Mastra Documentation](https://mastra.ai/docs)
 - [PostgreSQL pgvector](https://github.com/pgvector/pgvector)
 - [Deepgram API](https://developers.deepgram.com)
 - [Model Context Protocol](https://modelcontextprotocol.io)
